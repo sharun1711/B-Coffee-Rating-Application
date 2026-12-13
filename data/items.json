@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Midnight Espresso",
+    "origin": "Brazil",
+    "notes": "Dark chocolate, roasted nuts",
+    "emoji": "🌑",
+    "votes": 2
+  },
+  {
+    "id": 2,
+    "name": "Sunrise Pour-Over",
+    "origin": "Ethiopia",
+    "notes": "Blueberry, jasmine, citrus",
+    "emoji": "🌅",
+    "votes": 10
+  },
+  {
+    "id": 3,
+    "name": "Velvet Latte Blend",
+    "origin": "Colombia",
+    "notes": "Caramel, creamy body",
+    "emoji": "🥛",
+    "votes": 6
+  },
+  {
+    "id": 4,
+    "name": "Monsoon Malabar",
+    "origin": "India",
+    "notes": "Earthy, spicy, low acidity",
+    "emoji": "🌧️",
+    "votes": 1
+  },
+  {
+    "id": 5,
+    "name": "Highland Gold",
+    "origin": "Kenya",
+    "notes": "Blackcurrant, bright and juicy",
+    "emoji": "⛰️",
+    "votes": 2
+  },
+  {
+    "id": 6,
+    "name": "Cold Brew Classic",
+    "origin": "Guatemala",
+    "notes": "Smooth, cocoa, naturally sweet",
+    "emoji": "🧊",
+    "votes": 2
+  }
+]
